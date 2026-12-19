@@ -1,0 +1,44 @@
+[
+  {
+    "repo": "aws-serverless-mail",
+    "category": "SERVERLESS · AWS",
+    "lines": ["Multi-domain mail platform with webmail and", "admin panel, fully serverless on SES + Lambda."],
+    "metric": "≈ $4.5 / month idle",
+    "stack": ["Go", "TypeScript", "DynamoDB"]
+  },
+  {
+    "repo": "team-dashboard",
+    "category": "DEV TOOLS · CLAUDE CODE",
+    "lines": ["A live pixel-art office: every Claude Code", "sub-agent animates as it works, in real time."],
+    "metric": "1 runtime dep",
+    "stack": ["Node.js", "WebSocket", "Hooks"]
+  },
+  {
+    "repo": "thai-id-ocr",
+    "category": "LOCAL-FIRST AI",
+    "lines": ["Reads Thai ID cards locally: OpenCV and", "EasyOCR, cleaned up by a local Qwen2.5."],
+    "metric": "local LLM",
+    "stack": ["FastAPI", "Ollama", "Next.js"]
+  },
+  {
+    "repo": "ai-vision-classroom",
+    "category": "COMPUTER VISION",
+    "lines": ["Real-time classroom behavior analysis from", "IP cameras with YOLOv8 and pose estimation."],
+    "metric": "real-time RTSP",
+    "stack": ["YOLOv8", "MediaPipe", "Redis"]
+  },
+  {
+    "repo": "homelab-speedtest",
+    "category": "NETWORKING · HOMELAB",
+    "lines": ["Tuning a Proxmox storage fabric, one", "bottleneck at a time, measured with iperf3."],
+    "metric": "19 → 78 Gbps",
+    "stack": ["Proxmox", "MTU 9000", "iperf3"]
+  },
+  {
+    "repo": "m1-neon-ai-core",
+    "category": "LOW-LEVEL · APPLE SILICON",
+    "lines": ["Hand-written ARM NEON matrix multiply for M1,", "exposed to Node.js through a native addon."],
+    "metric": "bypasses V8",
+    "stack": ["ARM asm", "C", "Node addon"]
+  }
+]
